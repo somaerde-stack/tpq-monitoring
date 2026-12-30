@@ -47,7 +47,7 @@ export default function RootLayout({
               })}
             </nav>
             <div className="p-4 border-t border-emerald-800 text-xs text-emerald-300">
-              v0.1.0 • Tauri v2 + Next.js
+              v0.2.0 • Full CRUD SQLite
             </div>
           </aside>
           <main className="flex-1 p-6 md:p-8 overflow-y-auto">{children}</main>

@@ -1,6 +1,6 @@
 [package]
 name = "tpq-monitor-desktop"
-version = "0.1.0"
+version = "0.2.0"
 description = "Program Monitoring Kehadiran dan Kurikulum TPQ"
 edition = "2021"
 
